@@ -1,0 +1,32 @@
+{
+  "assistantName": "Edith",
+  "voiceLanguage": "en-IN",
+  "searchUrl": "https://www.google.com/search?q=",
+  "helpText": "You can say: open website youtube, go to github.com, open calculator, time, search space news, voice, or quit.",
+  "sites": {
+    "google": "https://www.google.com",
+    "youtube": "https://www.youtube.com",
+    "gmail": "https://mail.google.com",
+    "github": "https://github.com",
+    "wikipedia": "https://www.wikipedia.org",
+    "facebook": "https://www.facebook.com",
+    "instagram": "https://www.instagram.com",
+    "twitter": "https://x.com",
+    "linkedin": "https://www.linkedin.com",
+    "whatsapp web": "https://web.whatsapp.com",
+    "netflix": "https://www.netflix.com",
+    "amazon": "https://www.amazon.in",
+    "flipkart": "https://www.flipkart.com",
+    "stack overflow": "https://stackoverflow.com",
+    "claude": "https://claude.ai"
+  },
+  "apps": {
+    "calculator": "calculator:",
+    "paint": "ms-paint:",
+    "settings": "ms-settings:",
+    "camera": "microsoft.windows.camera:",
+    "clock": "ms-clock:",
+    "snipping tool": "ms-screenclip:",
+    "microsoft store": "ms-windows-store:"
+  }
+}
